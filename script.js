@@ -69,28 +69,35 @@ if (separator) {
 
 const aboutSection = document.querySelector(".about-section");
 const greeting = document.querySelector(".about-greeting");
-const greetingRing = document.querySelector(".about-greeting__ring path");
-if (aboutSection && greeting && greetingRing) {
-  const ringLength = greetingRing.getTotalLength();
-  greetingRing.style.strokeDasharray = `${ringLength}`;
-  greetingRing.style.strokeDashoffset = `${ringLength}`;
+const greetingUnderline = document.querySelector(".about-greeting__underline path");
+const greetingFallback = greeting?.querySelector(".about-greeting__fallback");
+if (aboutSection && greeting && greetingFallback && greetingUnderline) {
+  const underlineLength = greetingUnderline.getTotalLength();
+  greetingUnderline.style.strokeDasharray = `${underlineLength}`;
+  greetingUnderline.style.strokeDashoffset = `${underlineLength}`;
 
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let greetingStarted = false;
-  if (!prefersReducedMotion) greeting.classList.add("is-animatable");
   const writeGreeting = () => {
     if (greetingStarted) return;
     greetingStarted = true;
     if (prefersReducedMotion) {
-      greeting.classList.add("is-revealing", "is-written");
-      greetingRing.style.strokeDashoffset = "0";
+      greeting.classList.add("is-written");
+      greetingUnderline.style.strokeDashoffset = "0";
       return;
     }
 
-    requestAnimationFrame(() => requestAnimationFrame(() => {
-      greeting.classList.add("is-revealing", "is-written");
-      greetingRing.style.strokeDashoffset = "0";
-    }));
+    greeting.classList.add("is-writing");
+    requestAnimationFrame(() => requestAnimationFrame(() => greeting.classList.add("is-revealing")));
+
+    const settleGreeting = () => {
+      greeting.classList.add("is-written");
+      greetingUnderline.style.strokeDashoffset = "0";
+    };
+    greetingFallback.addEventListener("transitionend", (event) => {
+      if (event.propertyName === "clip-path") settleGreeting();
+    }, { once: true });
+    window.setTimeout(settleGreeting, 2050);
   };
 
   if (prefersReducedMotion || !("IntersectionObserver" in window)) {
