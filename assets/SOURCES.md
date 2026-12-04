@@ -9,3 +9,5 @@ Copied on 2026-12-03 from Abril Cuenca's public portfolio for the local rework p
 - `Lampara.jpeg` — https://portafolio-digital-art.pages.dev/images/Lampara.jpeg
 - `Nino.jpeg` — https://portafolio-digital-art.pages.dev/images/Ni%C3%B1o.jpeg
 - `AbrilCuenca-Portrait.png` — supplied by Abril in this conversation for the About Me portrait.
+
+- Bodoni Moda — bundled Latin font subsets from Google Fonts (SIL Open Font License); the license is in assets/fonts/OFL.txt.
