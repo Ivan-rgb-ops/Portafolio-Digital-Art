@@ -118,7 +118,7 @@
 .about-greeting.is-writing.is-revealing .about-greeting__fallback{clip-path:inset(-.12em 0 -.2em 0)}
 .about-greeting>span{display:inline}
 .about-greeting__name{position:relative;display:inline-block!important;white-space:nowrap}
-.about-greeting__underline{position:absolute;left:-.015em;top:-.04em;width:calc(100% + .06em);height:1.08em;overflow:visible;color:#b9684e}
+.about-greeting__underline{position:absolute;left:-.015em;top:.64em;width:126%;height:.56em;overflow:visible;color:#b9684e}
 .about-greeting__underline path{fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke;transition:stroke-dashoffset 2s cubic-bezier(.16,1,.3,1) .2s}
 .about-greeting__sparkle{position:absolute;top:-.2em;right:-.43em;width:.38em;height:.46em;overflow:visible;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:0;transform:scale(.75) rotate(-12deg);transform-origin:50% 60%;transition:opacity .35s ease .65s,transform .55s cubic-bezier(.16,1,.3,1) .65s}
 .about-greeting.is-written .about-greeting__underline path{stroke-dashoffset:0}
