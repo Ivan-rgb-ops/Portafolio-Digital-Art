@@ -230,3 +230,20 @@
  .software-set[aria-hidden="true"]{display:none}
  .software-set:not([aria-hidden="true"]){width:100%;justify-content:space-evenly;flex-wrap:wrap;padding-right:0}
 }
+
+/* About contact: hand-drawn links replace the generic CTA. */
+.about-contact{display:flex;align-items:flex-start;gap:clamp(2.5rem,6vw,5.5rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.about-contact__email,.about-contact__social{display:flex;flex-direction:column;align-items:center;gap:.7rem;color:#353b46;text-align:center}
+.about-contact__email{font-size:.75rem;letter-spacing:.035em;transition:color 180ms ease}
+.about-contact__envelope{width:74px;height:64px;overflow:visible}
+.about-contact__envelope path,.about-contact__social-link path{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.about-contact__envelope path:nth-child(2){stroke-width:1.45}
+.about-contact__envelope path:nth-child(3){stroke-width:1.3}
+.about-contact__social-links{display:flex;height:64px;align-items:center;gap:.65rem}
+.about-contact__social-link{display:grid;width:48px;height:54px;place-items:center;color:#353b46;transition:color 180ms ease,transform 180ms ease}
+.about-contact__social-link svg{width:44px;height:50px;overflow:visible}
+.about-contact__social-link--linkedin svg{width:48px}
+.about-contact__email>span,.about-contact__social>span{font:.82rem var(--serif);color:#555b65}
+.about-contact__email:hover,.about-contact__social-link:hover{color:#b9684e}
+.about-contact__social-link:hover{transform:rotate(-4deg) translateY(-2px)}
+@media(max-width:520px){.about-contact{gap:1.6rem;margin-top:2.2rem}.about-contact__email{font-size:.7rem}.about-contact__email>span,.about-contact__social>span{font-size:.75rem}.about-contact__social-links{gap:.2rem}.about-contact__social-link{width:42px}.about-contact__social-link svg{width:40px;height:46px}}
