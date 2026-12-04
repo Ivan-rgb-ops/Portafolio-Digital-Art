@@ -106,7 +106,7 @@
 .about-section{position:relative;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);overflow:hidden}
 .about-separator{position:relative;z-index:1;width:min(100% - 2.5rem,1440px);height:58px;margin:-1.8rem auto -1.2rem;pointer-events:none;color:#30343f}
 .about-separator svg{display:block;width:100%;height:100%;overflow:visible}
-.about-separator path{fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke;transition:stroke-dashoffset 1.55s cubic-bezier(.2,.7,.2,1)}
+.about-separator path{fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke;transition:stroke-dashoffset 2.7s cubic-bezier(.2,.7,.2,1)}
 .about-separator__tail{opacity:.58;transition-delay:.28s!important}
 .about-separator.is-drawn path{stroke-dashoffset:0}
 .work-section:has(.discipline-panel[open])~.about-separator{display:none}
@@ -118,7 +118,7 @@
 .about-greeting>span{display:inline}
 .about-greeting__name{position:relative;display:inline-block!important;white-space:nowrap}
 .about-greeting__underline{position:absolute;left:-.02em;right:-.04em;bottom:-.2em;width:calc(100% + .08em);height:.2em;overflow:visible;color:#b9684e}
-.about-greeting__underline path{fill:none;stroke:currentColor;stroke-width:9;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke;transition:stroke-dashoffset 1.05s cubic-bezier(.16,1,.3,1) .2s}
+.about-greeting__underline path{fill:none;stroke:currentColor;stroke-width:9;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke;transition:stroke-dashoffset 1.8s cubic-bezier(.16,1,.3,1) .2s}
 .about-greeting__sparkle{position:absolute;top:-.2em;right:-.43em;width:.38em;height:.46em;overflow:visible;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:0;transform:scale(.75) rotate(-12deg);transform-origin:50% 60%;transition:opacity .35s ease .65s,transform .55s cubic-bezier(.16,1,.3,1) .65s}
 .about-greeting.is-written .about-greeting__underline path{stroke-dashoffset:0}
 .about-greeting.is-written .about-greeting__sparkle{opacity:1;transform:scale(1) rotate(0)}
