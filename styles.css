@@ -112,7 +112,7 @@
 .about-separator.is-drawn path{stroke-dashoffset:0}
 .work-section:has(.discipline-panel[open])~.about-separator{display:none}
 .about-separator.is-static path{stroke-dashoffset:0}
-.about-greeting{position:relative;width:fit-content;max-width:100%;padding-right:1.1em;font-size:clamp(3.25rem,5.3vw,5.7rem)!important;line-height:.98!important;letter-spacing:-.055em!important}
+.about-greeting{position:relative;width:fit-content;max-width:100%;padding-right:.65em;font-size:clamp(2.3rem,4.7vw,4.4rem)!important;line-height:.98!important;letter-spacing:-.055em!important;white-space:nowrap}
 .about-greeting>.about-greeting__fallback{display:inline-block;max-width:100%;vertical-align:bottom;clip-path:inset(-.9em -1.3em -.2em 0);transition:clip-path 1.8s cubic-bezier(.65,.05,.35,1)}
 .about-greeting.is-writing .about-greeting__fallback{clip-path:inset(-.9em 100% -.2em 0)}
 .about-greeting.is-writing.is-revealing .about-greeting__fallback{clip-path:inset(-.9em -1.3em -.2em 0)}
@@ -134,7 +134,7 @@
 @media(max-width:800px){
  .about-section{grid-template-columns:1fr;gap:2.8rem}
  .about-separator{width:calc(100% - 2.2rem);height:48px;margin:-1rem auto -.5rem}
- .about-greeting{font-size:clamp(3.1rem,11vw,4.7rem)!important}
+ .about-greeting{padding-right:.65em;font-size:clamp(2.1rem,9.5vw,4.5rem)!important;white-space:nowrap}
  .about-greeting__sparkle{right:-.35em}
  .about-image-wrap{width:min(100%,410px);height:auto;min-height:0;aspect-ratio:5/8}
  .about-doodle--spark{top:2.4rem;right:5%}
