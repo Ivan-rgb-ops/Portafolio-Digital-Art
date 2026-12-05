@@ -67,6 +67,22 @@ if (separator) {
   }
 }
 
+document.querySelectorAll(".about-text p").forEach((paragraph) => {
+  const words = paragraph.textContent.trim().split(/\s+/);
+  const fragment = document.createDocumentFragment();
+
+  words.forEach((word, index) => {
+    const span = document.createElement("span");
+    span.className = "about-word";
+    span.style.transitionDelay = `${Math.min(index * 22, 460)}ms`;
+    span.textContent = word;
+    fragment.append(span);
+    if (index < words.length - 1) fragment.append(document.createTextNode(" "));
+  });
+
+  paragraph.replaceChildren(fragment);
+});
+
 const aboutSection = document.querySelector(".about-section");
 const greeting = document.querySelector(".about-greeting");
 const greetingUnderline = document.querySelector(".about-greeting__underline path");
