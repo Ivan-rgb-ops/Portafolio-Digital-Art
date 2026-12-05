@@ -113,9 +113,9 @@
 .work-section:has(.discipline-panel[open])~.about-separator{display:none}
 .about-separator.is-static path{stroke-dashoffset:0}
 .about-greeting{position:relative;width:fit-content;max-width:100%;padding-right:.8em;font-size:clamp(3.25rem,5.3vw,5.7rem)!important;line-height:.98!important;letter-spacing:-.055em!important}
-.about-greeting>.about-greeting__fallback{display:inline-block;max-width:100%;vertical-align:bottom;clip-path:inset(-.12em -1.1em -.2em 0);transition:clip-path 1.8s cubic-bezier(.65,.05,.35,1)}
-.about-greeting.is-writing .about-greeting__fallback{clip-path:inset(-.12em 100% -.2em 0)}
-.about-greeting.is-writing.is-revealing .about-greeting__fallback{clip-path:inset(-.12em -1.1em -.2em 0)}
+.about-greeting>.about-greeting__fallback{display:inline-block;max-width:100%;vertical-align:bottom;clip-path:inset(-.68em -1.1em -.2em 0);transition:clip-path 1.8s cubic-bezier(.65,.05,.35,1)}
+.about-greeting.is-writing .about-greeting__fallback{clip-path:inset(-.68em 100% -.2em 0)}
+.about-greeting.is-writing.is-revealing .about-greeting__fallback{clip-path:inset(-.68em -1.1em -.2em 0)}
 .about-greeting>span{display:inline}
 .about-greeting__name{position:relative;display:inline-block!important;white-space:nowrap}
 .about-greeting__underline{position:absolute;left:-.015em;top:.64em;width:126%;height:.56em;overflow:visible;color:#b9684e}
