@@ -112,17 +112,18 @@
 .about-separator.is-drawn path{stroke-dashoffset:0}
 .work-section:has(.discipline-panel[open])~.about-separator{display:none}
 .about-separator.is-static path{stroke-dashoffset:0}
-.about-greeting{position:relative;width:fit-content;max-width:100%;padding-right:.4em;font-size:clamp(3.25rem,5.3vw,5.7rem)!important;line-height:.98!important;letter-spacing:-.055em!important}
-.about-greeting>.about-greeting__fallback{display:inline-block;max-width:100%;vertical-align:bottom;clip-path:inset(-.12em -.6em -.2em 0);transition:clip-path 1.8s cubic-bezier(.65,.05,.35,1)}
+.about-greeting{position:relative;width:fit-content;max-width:100%;padding-right:.8em;font-size:clamp(3.25rem,5.3vw,5.7rem)!important;line-height:.98!important;letter-spacing:-.055em!important}
+.about-greeting>.about-greeting__fallback{display:inline-block;max-width:100%;vertical-align:bottom;clip-path:inset(-.12em -1.1em -.2em 0);transition:clip-path 1.8s cubic-bezier(.65,.05,.35,1)}
 .about-greeting.is-writing .about-greeting__fallback{clip-path:inset(-.12em 100% -.2em 0)}
-.about-greeting.is-writing.is-revealing .about-greeting__fallback{clip-path:inset(-.12em -.6em -.2em 0)}
+.about-greeting.is-writing.is-revealing .about-greeting__fallback{clip-path:inset(-.12em -1.1em -.2em 0)}
 .about-greeting>span{display:inline}
 .about-greeting__name{position:relative;display:inline-block!important;white-space:nowrap}
 .about-greeting__underline{position:absolute;left:-.015em;top:.64em;width:126%;height:.56em;overflow:visible;color:#b9684e}
 .about-greeting__underline path{fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke;transition:stroke-dashoffset 2s cubic-bezier(.16,1,.3,1) .2s}
-.about-greeting__sparkle{position:absolute;top:-.2em;right:-.43em;width:.38em;height:.46em;overflow:visible;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:0;transform:scale(.75) rotate(-12deg);transform-origin:50% 60%;transition:opacity .35s ease .65s,transform .55s cubic-bezier(.16,1,.3,1) .65s}
+.about-greeting__starfish{position:absolute;top:-.48em;right:-.62em;width:.62em;height:.62em;overflow:visible;fill:none;stroke:var(--ink);stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;opacity:0;transform:scale(.75) rotate(-12deg);transform-origin:50% 60%;transition:opacity .35s ease .65s,transform .55s cubic-bezier(.16,1,.3,1) .65s}
+.about-greeting__starfish circle{fill:var(--paper-soft);stroke-width:1.3}
 .about-greeting.is-written .about-greeting__underline path{stroke-dashoffset:0}
-.about-greeting.is-written .about-greeting__sparkle{opacity:1;transform:scale(1) rotate(0)}
+.about-greeting.is-written .about-greeting__starfish{opacity:1;transform:scale(1) rotate(0)}
 .about-image-wrap{width:100%;max-width:540px;height:auto;aspect-ratio:5/8;min-height:0;justify-self:center}
 .about-image-wrap img{object-position:center 38%}
 .about-text p{margin:0}
@@ -135,13 +136,13 @@
  .about-section{grid-template-columns:1fr;gap:2.8rem}
  .about-separator{width:calc(100% - 2.2rem);height:48px;margin:-1rem auto -.5rem}
  .about-greeting{font-size:clamp(3.1rem,11vw,4.7rem)!important}
- .about-greeting__sparkle{right:-.35em}
+ .about-greeting__starfish{right:-.48em}
  .about-image-wrap{width:min(100%,410px);height:auto;min-height:0;aspect-ratio:5/8}
  .about-doodle--spark{top:2.4rem;right:5%}
  .about-doodle--loop{right:3%;bottom:4%}
  .about-doodle--star{left:3%;bottom:14%}
 }
-@media(prefers-reduced-motion:reduce){.about-separator path,.about-greeting__underline path,.about-greeting__fallback{transition:none!important;stroke-dashoffset:0!important;clip-path:none!important}.about-greeting__sparkle{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.about-separator path,.about-greeting__underline path,.about-greeting__fallback{transition:none!important;stroke-dashoffset:0!important;clip-path:none!important}.about-greeting__starfish{opacity:1;transform:none;transition:none}}
 
 /* Large, arched artwork covers; select one to view the original image. */
 .discipline-arches:has(.discipline-panel[open]){max-width:1280px}
