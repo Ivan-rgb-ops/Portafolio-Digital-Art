@@ -105,6 +105,7 @@
 
 /* About: portrait, authored pencil-like marks, and readable long-form bio. */
 .about-section{position:relative;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);overflow:hidden}
+.about-copy{position:relative;width:fit-content;max-width:100%;justify-self:start}
 .about-separator{position:relative;z-index:1;width:min(100% - 2.5rem,1440px);height:58px;margin:-1.8rem auto -1.2rem;pointer-events:none;color:#30343f}
 .about-separator svg{display:block;width:100%;height:100%;overflow:visible}
 .about-separator path{fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke;transition:stroke-dashoffset 2.7s cubic-bezier(.2,.7,.2,1)}
@@ -130,7 +131,7 @@
 .about-word{display:inline-block;opacity:0;transform:translateY(.24em);transition:opacity .68s cubic-bezier(.16,1,.3,1),transform .68s cubic-bezier(.16,1,.3,1)}
 .about-section.is-visible .about-word{opacity:1;transform:translateY(0)}
 .about-doodle{position:absolute;fill:none;stroke:#6b7280;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;opacity:.68;pointer-events:none}
-.about-doodle--spark{width:54px;height:54px;top:9%;right:6%;stroke:#a68753;opacity:.52;filter:drop-shadow(0 0 0 rgba(214,172,78,0));transform:scale(.94) rotate(-8deg);transition:opacity .45s ease,filter .6s ease,stroke .45s ease,transform .6s cubic-bezier(.16,1,.3,1)}.about-section.is-visible .about-doodle--spark{stroke:#c99835;opacity:1;filter:drop-shadow(0 0 5px rgba(214,172,78,.72)) drop-shadow(0 0 13px rgba(214,172,78,.36));transform:scale(1.1) rotate(0)}
+.about-doodle--spark{width:54px;height:54px;top:-1.5rem;right:-1.2rem;stroke:#a68753;opacity:.52;filter:drop-shadow(0 0 0 rgba(214,172,78,0));transform:scale(.94) rotate(-8deg);transition:opacity .45s ease,filter .6s ease,stroke .45s ease,transform .6s cubic-bezier(.16,1,.3,1)}.about-section.is-visible .about-doodle--spark{stroke:#c99835;opacity:1;filter:drop-shadow(0 0 5px rgba(214,172,78,.72)) drop-shadow(0 0 13px rgba(214,172,78,.36));transform:scale(1.1) rotate(0)}
 
 .about-doodle--star{width:44px;height:44px;left:4%;bottom:14%;transform:rotate(8deg)}
 @media(max-width:800px){
@@ -139,7 +140,8 @@
  .about-greeting{padding-right:.65em;font-size:clamp(2.1rem,9.5vw,4.5rem)!important;white-space:nowrap}
  .about-greeting__sparkle{right:-.35em}
  .about-image-wrap{width:min(100%,410px);height:auto;min-height:0;aspect-ratio:5/8}
- .about-doodle--spark{top:2.4rem;right:5%}
+ .about-copy{width:fit-content;max-width:100%;justify-self:start}
+ .about-doodle--spark{top:-1.3rem;right:-.8rem}
 .about-doodle--star{left:3%;bottom:14%}
 }
 @media(prefers-reduced-motion:reduce){.about-separator path,.about-greeting__underline path,.about-greeting__fallback{transition:none!important;stroke-dashoffset:0!important;clip-path:none!important}.about-greeting__sparkle{opacity:1;transform:none;transition:none}}
